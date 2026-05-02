@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Crista · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Crista Hermance / Estate Planning Mom by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Crista">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @estateplanningmom by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Crista · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Crista Hermance / Estate Planning Mom</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @estateplanningmom IG (27K) ──────────────────┐
+├── @estateplanningmom TikTok ───────────────────┤
+├── YouTube (parallel @estateplanningmom channel)─┤
+├── Podcast guest appearances ────────────────────┤
+├── Hermance Law SEO + community workshops ──────┤
+└── Cold ads (Phase 4) - Meta + YouTube ─────────┘
+                            ↓
+                  LINKTREE / BIO ROUTER
+                            ↓
+        ┌── PARENT'S 5-MIN ESTATE PLANNING SCORE ──┐
+        │   (Typeform / ScoreApp · 8q · 5 min)     │
+        │   Captures email + state + child count + │
+        │   asset class                            │
+        └────────────────────┬─────────────────────┘
+                             ↓
+                ┌────────────┼────────────┐
+                ↓            ↓            ↓
+         California      Non-CA       Estate-planning
+         parent          parent       attorney
+                ↓            ↓            ↓
+         BOOK CONSULT   STARTER KIT   MENTORSHIP
+         (Hermance Law) ($97-$197)    (interest list)
+                ↓            ↓            ↓
+         CA-only legal  Email +        Cohort fills 3x/yr
+         services       upsell         12 attorneys per
+         (existing)     to mentorship  $2.5K-$5K seat
+                        if attorney
+                        flag flips
+
+PARALLEL TRACK
+Webinar attendees + e-guide downloads → 7-touch nurture by segment
+Existing affiliate-attorney directory (CA, NY, TN, DC) → mentorship grad pipeline
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parent's Estate Planning Starter Kit landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Custom HTML / Webflow</td>
+</tr>
+<tr>
+<td>Starter Kit digital assets (templates + 60-90 min video)</td>
+<td>1</td>
+<td>AG1 + Crista</td>
+<td>Notion + Frame.io + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + payment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit</td>
+</tr>
+<tr>
+<td>Brand colours + landing visual identity</td>
+<td>1</td>
+<td>AG1</td>
+<td>Already locked navy + warm gold</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>Parent's 5-Minute Estate Planning Score</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>7-touch segmented nurture</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Bio link router update</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>Mom-Brand Attorney Mentorship landing</td>
+<td>2</td>
+<td>AG1 + Crista</td>
+<td>Custom HTML + Typeform application</td>
+</tr>
+<tr>
+<td>Cohort community + module library</td>
+<td>3</td>
+<td>AG1 + Crista</td>
+<td>Skool + Riverside recordings</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll banking</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Local Ventura studio + on-site</td>
+</tr>
+<tr>
+<td>Reel scripts + 40-hook content calendar</td>
+<td>3</td>
+<td>AG1 + Crista</td>
+<td>Notion + CapCut</td>
+</tr>
+<tr>
+<td>Parallel @estateplanningmom YouTube channel + back-catalog re-upload</td>
+<td>3</td>
+<td>AG1 + Crista</td>
+<td>YouTube Studio</td>
+</tr>
+<tr>
+<td>Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences from Starter Kit buyers</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Course host:</strong> Kajabi (preferred - all-in-one for digital products + cohort) or Teachable</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi (speed) - we ship custom HTML day 1, migrate to platform if she prefers</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for parent + small-business audiences) or Kajabi-native</li>
+<li><strong>Quiz / Scorecard:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> Stripe (Starter Kit + mentorship)</li>
+<li><strong>Video host:</strong> Wistia (Starter Kit walk-through) + YouTube (long-form library) + Loom (1:1 reviews for founder-tier mentorship)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> Hermance Law's existing firm CRM stays untouched. Mom-brand audience runs on Kit + Kajabi for clean separation.</li>
+<li><strong>Community / Mentorship:</strong> Skool (preferred - low overhead) or Circle</li>
+<li><strong>Scheduling:</strong> Calendly (default) or Cal.com</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Quiz → Email · ScoreApp triggers Kit on quiz completion with score + state + child-count + asset-class tags</li>
+<li>Email → Starter Kit · Kit triggers Kajabi enrolment on $97 / $197 purchase webhook</li>
+<li>Email → Mentorship interest list · Attorney-flagged respondents segmented to a separate Kit list, gated application opens quarterly</li>
+<li>Starter Kit completion → 30-day Kit drip routing CA buyers to Hermance Law consult, non-CA buyers to upgrade to founder-tier digital plan</li>
+<li>Hermance Law consult bookings stay on the firm's existing system - no migration risk</li>
+<li>All events → GA4 + Meta Pixel via GTM · captures full funnel attribution</li>
+<li>Affiliate-attorney directory updates handled inside the Mom-brand Notion, surfaces on estateplanningmom.com weekly</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Crista:</strong> filming (VSL + photoshoot day + Starter Kit walk-through), monthly mentorship live calls, top-line decisions on copy + brand, attorney-grade review of every public legal-adjacent claim</li>
+<li><strong>AG1 (Andrei):</strong> everything else - landing builds, email writing, automation setup, content production cycles, ads management, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>State bar advertising risk on Starter Kit</strong> → all copy reviewed by Crista before publish; every product page carries state-clean disclaimer; "this is not legal advice in your state" prominently surfaced</li>
+<li><strong>Heritance Lawyers rebrand timing collision</strong> → Mom-brand stack lives on estateplanningmom.com or fresh subdomain; firm site stays untouched mid-rebrand</li>
+<li><strong>VSL filming delays</strong> → use existing flagship YouTube video as Phase 1 placeholder (XASZHq8VNTY - "How to Choose Guardians for Your Kids When You Can't Decide"); replace with custom Mom-brand VSL by end of Phase 1</li>
+<li><strong>Mentorship cohort under-fills first round</strong> → soft-launch with first cohort capped at 8 (not 12) for proof; expand from cohort 2 onward</li>
+<li><strong>Cross-state legal compliance on Starter Kit</strong> → templates are educational only; product framed as a "starter kit you bring to your local attorney," not a legal plan replacement</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 · Starter Kit landing live · 80+ buyers in first 30 days</li>
+<li>Phase 2 · 1,500+ quiz completions · 8-12% IG-to-email conversion</li>
+<li>Phase 2 · Mentorship cohort 1 application list · 30+ attorneys</li>
+<li>Phase 3 · 40+ short-form parent-led posts shipped · parallel <code>@estateplanningmom</code> YouTube channel published with 12+ re-uploaded long-forms</li>
+<li>Phase 4 · Meta CPL under $30 (parent audience) · ROAS 3x by week 12</li>
+<li>Year-1 floor target · $220K-$590K incremental on top of Hermance Law revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-02 &middot; Built for @estateplanningmom</div>
+  </footer>
+</article>
+
+</body>
+</html>
